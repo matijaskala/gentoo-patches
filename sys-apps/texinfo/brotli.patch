@@ -1,17 +1,13 @@
 --- a/info/filesys.c
 +++ b/info/filesys.c
-@@ -60,9 +60,11 @@
- #if STRIP_DOT_EXE
-   { ".gz", "gunzip" },
-   { ".lz", "lunzip" },
-+  { ".br", "brunzip" },
- #else
-   { ".gz", "gzip -d" },
-   { ".lz", "lzip -d" },
-+  { ".br", "brzip -d" },
- #endif
+@@ -60,6 +60,7 @@
    { ".xz", "unxz" },
    { ".bz2", "bunzip2" },
+   { ".z", "gunzip" },
++  { ".br", "brunzip" },
+   { ".lzma", "unlzma" },
+   { ".Z", "uncompress" },
+   { ".zst", "unzstd", "--rm", "-q" },
 --- a/install-info/install-info.c
 +++ b/install-info/install-info.c
 @@ -438,6 +438,11 @@
