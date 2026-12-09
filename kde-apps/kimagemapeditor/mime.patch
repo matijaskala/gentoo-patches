@@ -1,9 +1,0 @@
---- a/org.kde.kimagemapeditor.desktop
-+++ b/org.kde.kimagemapeditor.desktop
-@@ -1,6 +1,5 @@
- [Desktop Entry]
- Type=Application
--MimeType=text/html;
- Exec=kimagemapeditor -qwindowtitle %c %F
- Icon=kimagemapeditor
- Terminal=false
